@@ -60,3 +60,12 @@ img {
   max-width: 300px;
   border: 4px solid #16244a;
 }
+
+video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  border: 4px solid #16244a;
+  background-color: #000000;
+}
